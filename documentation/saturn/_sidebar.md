@@ -11,6 +11,8 @@
   - [Adding Content](content/adding_content.md)
   - [Adding Music](content/music.md)
   - [Adding Stage-Up Stages](content/stage_up.md)
+  - [Adding Localization](content/localization.md)
+  - [Adding LEDs](content/led.md)
   - [Adding Console Colors](content/console_color.md)
   - [Adding Emblems](content/emblem.md)
   - [Adding Icons](content/icon.md)

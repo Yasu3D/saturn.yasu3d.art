@@ -7,7 +7,7 @@
 > For more information about how to add any type of content, refer to the content-specific pages.
 
 # Adding Content
-SATURN can load custom, user-created content at runtime.
+SATURN relies on loading custom, user-created content at runtime.
 
 ## Location
 All custom content is located in the `StreamingAssets` directory of the game.
