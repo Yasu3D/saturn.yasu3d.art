@@ -15,7 +15,7 @@ StreamingAssets/
 ## Structure
 ```file
 Plate/
-└── <Plate Name>/
+└── <PLATE NAME>/
     ├── plate.sct
     └── plate.png
 ```

@@ -6,7 +6,7 @@ Auto-generated emblems are locked until you clear the stage with a certain grade
 
 > [!TIP]
 > To learn more about how Stage-Up stages can define Emblems, refer to this page:
-> [Adding Stage-Up Stages](/content/stage_up.md)
+> [Adding Stage-Up Stages](/content/stage_up#Emblems)
 
 ## Format
 Emblem images should have a resolution of `256px * 256px`.
@@ -22,7 +22,7 @@ StreamingAssets/
 ## Structure
 ```file
 Emblem/
-└── <Emblem Name>/
+└── <EMBLEM NAME>/
     ├── emblem.sct
     └── emblem.png
 ```

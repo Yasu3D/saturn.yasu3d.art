@@ -9,5 +9,14 @@ StreamingAssets/
         └── NoteSound/
 ```
 
-
 ## Structure
+```file
+SystemMusic/
+└── <NOTE SOUND NAME>/
+    ├── audio/
+    │   ├── click.wav
+    │   ├── guide.wav
+    │   ├── touch_marvelous.wav
+    │   └── etc...
+    └── note_sound.sct
+```

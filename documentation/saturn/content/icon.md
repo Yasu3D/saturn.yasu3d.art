@@ -8,7 +8,7 @@ Auto-generated Icons are locked until you clear every valid difficulty of a Song
 
 > [!TIP]
 > To learn more about how Songs can define Icons, refer to this page:
-> [Adding Music](/content/music.md)
+> [Adding Music](/content/music#Icons)
 
 ## Properties
 ### Enable Shading
@@ -30,7 +30,7 @@ StreamingAssets/
 ## Structure
 ```file
 Icon/
-└── <Icon Name>/
+└── <ICON NAME>/
     ├── icon.sct
     └── icon.png
 ```

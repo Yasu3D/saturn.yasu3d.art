@@ -10,35 +10,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="593664f8-6730-439f-9100-280782d80830" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/documentation/saturn/operator/test_menu/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documentation/saturn/version_history.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/_sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/_sidebar.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/adding_content.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/adding_content.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/cosmetics.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/cosmetics.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/led.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/led.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/locales.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/locales.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/music.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/music.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/custom-content/stage_up.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/custom-content/stage_up.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/console_color.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/console_color.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/icon_saturn_logo_static.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/icon_saturn_logo_static.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_horizontal.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/leds_horizontal.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_horizontal_texture.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/leds_horizontal_texture.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_vertical.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/leds_vertical.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_vertical_texture.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/leds_vertical_texture.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/navigator_layout.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/navigator_layout.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/unit-circle-pos-0-size-10.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/unit-circle-pos-0-size-10.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/unit-circle-pos-0-size-15.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/unit-circle-pos-0-size-15.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/unit-circle-pos-0-size-5.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/unit-circle-pos-0-size-5.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/unit-circle-pos-5-size-10.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/unit-circle-pos-5-size-10.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/unit-circle.png" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/media/unit-circle.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/operation-info/error_messages.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/operation-info/error_messages.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/operation-info/system_test_menu.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/operation-info/system_test_menu.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/documentation/saturn/operation-info/usb_data_import.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/saturn-old/operation-info/usb_data_import.md" afterDir="false" />
-    </list>
+    <list default="true" id="593664f8-6730-439f-9100-280782d80830" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -73,23 +45,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;X:/_Software Development/saturn.yasu3d.art&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.grazie&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "saturn-release-docs",
+    "last_opened_file_path": "X:/_Software Development/saturn.yasu3d.art",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.grazie",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="593664f8-6730-439f-9100-280782d80830" name="Changes" comment="" />

@@ -1,6 +1,5 @@
 # Adding System Sounds
-
-system sounds are sound effects that play when interacting with the game.
+System Sounds are sound effects that play when interacting with SATURN.
 
 ## Location
 ```file
@@ -11,4 +10,12 @@ StreamingAssets/
 ```
 
 ## Structure
-
+```file
+SystemMusic/
+└── <SYSTEM SOUND NAME>/
+    ├── audio/
+    │   ├── alert_bad.wav
+    │   ├── alert_good.wav
+    │   └── etc...
+    └── system_sound.sct
+```
