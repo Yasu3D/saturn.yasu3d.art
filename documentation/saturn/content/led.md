@@ -38,7 +38,6 @@ StreamingAssets/
     ├── led_gameplay_clear_ml.png
     ├── led_gameplay_vfx_rnote.png
     ├── led_global_vfx_ripple.png
-    ├── led_modeselect_input_explanation.png
     ├── led_seeyou_stageup_clear.png
     ├── led_seeyou_stageup_failed.png
     ├── led_seeyou_standard_bad.png

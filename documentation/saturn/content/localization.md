@@ -8,7 +8,20 @@ There are too many message keys to reasonably list here. I recommend copying the
 New Lines are represented by `\n`.
 
 If specific values need to be displayed in a message (Name, Id, etc.), they are represented by `$1`, `$2`, `$3`, etc.  
-Refer to the default `en-US` locale to see if, and how many markers are used. 
+Refer to the default `en-US` locale to see where, and how many markers are used. 
+
+SATURN will interpret any text as a localization key, even the names/descriptions of cosmetics. If for some reason you have a cosmetic with the same name as a localization key, you can tell the localization system to skip localizing a message by adding a `!` to the beginning of it.  
+Example:
+```sct
+@NAME  button_start
+
+In-game appearance: START
+```
+```sct
+@NAME  !button_start
+
+In-game appearance: button_start
+```
 
 > [!TIP]
 > Localized Messages support TextMeshPro rich text tags. For more information, refer to this page:  

@@ -231,8 +231,8 @@ Navigators use the following Dialogue Ids:
 | `gameplay_cheer_noisy`                      | Played at regular intervals, if Navigator is set to be 'Noisy'.                                            |              |
 | `gameplay_cheer_clear`                      | The Clear Gauge surpasses the Clear Threshold.                                                             |              |
 | `gameplay_cheer_clear_loss`                 | The Clear Gauge falls below the Clear Threshold.                                                           |              |
-| `gameplay_clear_1`                          | Achieved 'CLEAR' without Missless, Full Combo, or ALL Marvelous.                                           |              |
-| `gameplay_clear_2`                          | Achieved 'CLEAR' with Missless or Full Combo.                                                              |              |
+| `gameplay_clear_1`                          | Achieved 'CLEAR' with Missless or lower.                                                                   |              |
+| `gameplay_clear_2`                          | Achieved 'CLEAR' with Full Combo.                                                                          |              |
 | `gameplay_clear_3`                          | Achieved 'CLEAR' with ALL Marvelous.                                                                       |              |
 | `gameplay_missless`                         | Achieved 'Missless'                                                                                        |              |
 | `gameplay_fullcombo`                        | Achieved 'Full Combo'                                                                                      |              |
@@ -251,6 +251,19 @@ Navigators use the following Dialogue Ids:
 | `gameplay_result_rate_sss`                  | Achieved Rate 'SSS', after score finishes counting in 'Results' menu.                                      |              |
 | `gameplay_result_rate_sss_plus`             | Achieved Rate 'SSS+', after score finishes counting in 'Results' menu.                                     |              |
 | `gameplay_result_rate_master`               | Achieved Rate 'MASTER', after score finishes counting in 'Results' menu.                                   |              |
+| `gameplay_result_rate_d_reaction`           | Achieved Rate 'D', after score finishes counting in 'Results' menu.                                        |              |
+| `gameplay_result_rate_c_reaction`           | Achieved Rate 'C', after score finishes counting in 'Results' menu.                                        |              |
+| `gameplay_result_rate_b_reaction`           | Achieved Rate 'B', after score finishes counting in 'Results' menu.                                        |              |
+| `gameplay_result_rate_a_reaction`           | Achieved Rate 'A', after score finishes counting in 'Results' menu.                                        |              |
+| `gameplay_result_rate_aa_reaction`          | Achieved Rate 'AA', after score finishes counting in 'Results' menu.                                       |              |
+| `gameplay_result_rate_aaa_reaction`         | Achieved Rate 'AAA', after score finishes counting in 'Results' menu.                                      |              |
+| `gameplay_result_rate_s_reaction`           | Achieved Rate 'S', after score finishes counting in 'Results' menu.                                        |              |
+| `gameplay_result_rate_s_plus_reaction`      | Achieved Rate 'S+', after score finishes counting in 'Results' menu.                                       |              |
+| `gameplay_result_rate_ss_reaction`          | Achieved Rate 'SS', after score finishes counting in 'Results' menu.                                       |              |
+| `gameplay_result_rate_ss_plus_reaction`     | Achieved Rate 'SS+', after score finishes counting in 'Results' menu.                                      |              |
+| `gameplay_result_rate_sss_reaction`         | Achieved Rate 'SSS', after score finishes counting in 'Results' menu.                                      |              |
+| `gameplay_result_rate_sss_plus_reaction`    | Achieved Rate 'SSS+', after score finishes counting in 'Results' menu.                                     |              |
+| `gameplay_result_rate_master_reaction`      | Achieved Rate 'MASTER', after score finishes counting in 'Results' menu.                                   |              |
 | `gameplay_multi_rank_1`                     | Achieved Rank '1' in multiplayer.                                                                          |              |
 | `gameplay_multi_rank_2`                     | Achieved Rank '2' in multiplayer.                                                                          |              |
 | `gameplay_multi_rank_3`                     | Achieved Rank '3' in multiplayer.                                                                          |              |

@@ -16,7 +16,7 @@ SATURN is a circular touch slider rhythm game with a big colorful ring. You can 
 5. Enjoy!
 
 > [!IMPORTANT]
-> If you are using a custom controller, ensure that the IO server software for your controller is running before launching the game.
+> If you are using a custom Input/Output solution, ensure that the IO server software for your solution is running before launching the game.
 
 > [!TIP]
 > To add content, refer to this page:  

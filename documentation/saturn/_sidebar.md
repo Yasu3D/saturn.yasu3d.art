@@ -3,6 +3,7 @@
 - [Introduction]()
 - [Version History](version_history.md)
 - [FAQ](faq.md)
+- [Terms of Use](terms_of_use.md)
 
 ---
 
