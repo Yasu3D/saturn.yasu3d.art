@@ -10,7 +10,7 @@ Only Tempo and Metre Change Events are handled elsewhere, as they are direct ele
 
 ## Metadata
 For a Chart to properly show up in SATURN, it needs metadata. Otherwise, it will be a blank Song with placeholder jacket artwork.  
-Please fill out all metadata to your best ability. If you are unsure about what a property does, either keep it at the default value or refer to the <a href="/documentation/saturn-data/index.html#/notation/entry">SATURN DATA Documentation for Entries</a> for more information.
+Please fill out all metadata to your best ability. If you are unsure about what a property does, either keep it at the default value or refer to the [SATURN DATA Documentation for Entries](/documentation/saturn-data/notation/entry.md) for more information.
 
 > [!TIP]
 > If a property has this button <img src="media/automate.png" width="20"> next to it, it can be automated!  
@@ -28,11 +28,11 @@ If successful, a waveform should appear behind the seek slider, and you should h
 
 > [!TIP]
 > If this icon <img src="media/warning.png" width="16"> appears next to "Audio", refer to this page:  
-> [Working with Filepaths in SATURN EDIT](guides/working_with_filepaths.md)
+> [Working with Filepaths in SATURN EDIT](/documentation/saturn-edit/guides/working_with_filepaths.md)
 
 > [!TIP]
 > If you are prompted to copy or move a file and don't know why, refer to this page:  
-> [Working with Filepaths in SATURN EDIT](guides/working_with_filepaths.md)
+> [Working with Filepaths in SATURN EDIT](/documentation/saturn-edit/guides/working_with_filepaths.md)
 
 ### Loudness Normalization
 Audio should be normalized so that players don't have to constantly re-adjust their volume because certain music is louder than others. 
@@ -63,7 +63,7 @@ You can edit these values by:
 > ```
 
 > [!TIP]
-> To learn more about how to create and edit events, refer to the "Insert" menu in the [Chart View (3D)](tool-windows/chart_view_3d.md#Insert) Tool Window, or the [Event List](tool-windows/event_list.md) Tool Window.
+> To learn more about how to create and edit events, refer to the "Insert" menu in the [Chart View (3D)](/documentation/saturn-edit/tool-windows/chart_view_3d.md#Insert) Tool Window, or the [Event List](/documentation/saturn-edit/tool-windows/event_list.md) Tool Window.
 
 ##### Offset
 Once the Tempo and Metre match, your music should not drift away from the Measure Lines anymore.  
@@ -82,7 +82,7 @@ The general idea should apply in all cases though.
 > Positive values move the audio **later**,  
 > Negative values move the audio **earlier**.
 
-<img src="media/offset.png" alt="A visual explanation for how to determine the correct audio offset.">
+<img src="/documentation/saturn-edit/_media/offset.png" alt="A visual explanation for how to determine the correct audio offset.">
 
 > [!TIP]
 > If you can't find a Tool Window titled "Waveform", you can open a new one here:

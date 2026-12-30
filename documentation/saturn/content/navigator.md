@@ -68,7 +68,7 @@ Navigators use the following textures:
 
 > [!TIP]
 > For more information about how LED animations work, refer to this page:
-> [Adding LED Animations](content/led)
+> [Adding LED Animations](/documentation/saturn/content/led.md)
 
 ## Writing
 Navigators can have very extensive writing. They can have multiple locales, which each contain 'Dialogues' with unique Ids. Those 'Dialogues' then each contain individual 'Lines' that are chosen randomly in-game, to support having different variations of the same voice line.

@@ -1,7 +1,7 @@
 # SATURN EDIT
-SATURN EDIT is the chart and cosmetics editor for <a href="/documentation/saturn/index.html#">SATURN</a>.  
+SATURN EDIT is the chart and cosmetics editor for [SATURN](/documentation/saturn/README.md).  
 It features:
-- Game-accurate rendering and visual effect simulation, thanks to <a href="/documentation/saturn-view/index.html#">SATURN VIEW</a>.
+- Game-accurate rendering and visual effect simulation, thanks to [SATURN VIEW](/documentation/saturn-view/README.md).
 - Game-accurate sound effect simulation.
 - Game-accurate judge area algorithms and visualization.
 - New Event types introduced in SATURN

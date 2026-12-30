@@ -8,7 +8,7 @@ Auto-generated Icons are locked until you clear every valid difficulty of a Song
 
 > [!TIP]
 > To learn more about how Songs can define Icons, refer to this page:
-> [Adding Music](/content/music#Icons)
+> [Adding Music](/documentation/saturn/content/music.md#Icons)
 
 ## Properties
 ### Enable Shading

@@ -1,11 +1,11 @@
 # Layer List
-The Event List Tool Window lets you create and edit Layer Events in a list view, as an alternative to editing them in the [3D Chart View](tool-windows/chart_view_3d.md).
+The Event List Tool Window lets you create and edit Layer Events in a list view, as an alternative to editing them in the [3D Chart View](/documentation/saturn-edit/tool-windows/chart_view_3d.md).
 
 > [!TIP]
 > Layer Events only include Speed Change Events, Visibility Change Events, Stop Effect Events, and Reverse Effect Events.  
-> If you want to edit Global Events in a list view, you can do so in the [Event List](tool-windows/event_list.md).
+> If you want to edit Global Events in a list view, you can do so in the [Event List](/documentation/saturn-edit/tool-windows/event_list.md).
 
-<img src="media/layer_list.png">
+<img src="/documentation/saturn-edit/media/layer_list.png">
 
 ## Layers
 A list of all Layers in the Chart.

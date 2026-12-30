@@ -8,7 +8,7 @@ Auto-generated Titles are locked until you achieve 'ALL MARVELOUS' on every vali
 
 > [!TIP]
 > To learn more about how Songs can define Titles, refer to this page:
-> [Adding Music](/content/music#Titles)
+> [Adding Music](/documentation/saturn/content/music.md#Titles)
 
 ## Location
 ```file

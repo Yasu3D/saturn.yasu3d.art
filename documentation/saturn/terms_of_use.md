@@ -6,11 +6,12 @@ The term "THE ORIGINAL SOFTWARE" as used here refers to the software designated 
 These Terms of Use are subject to change without prior notice. Any changes will be posted on this website. If you do not agree to the revised terms, please do not use SATURN.
 
 ## Prohibited Acts
-The following acts are prohibited:
-1. Modifying, redistributing, or repurposing SATURN or the data accompanying it, except as permitted.
-2. Using SATURN with data extracted from the ORIGINAL SOFTWARE.
-3. Associating the name of the ORIGINAL SOFTWARE with SATURN.  
-  Example: Including the name of the ORIGINAL SOFTWARE in the title or description of a gameplay video of SATURN.
-4. Using the name "SATURN" for commercial purposes.  
-  Example: Using the name "SATURN" to advertise the sale of peripheral devices ("controllers").
-5. Operating SATURN unattended and/or for profit, in a public area—such as a game center, arcade or convention—as to not risk passers-by mistaking it for the ORIGINAL SOFTWARE.
+**The following acts are prohibited:**
+1. Modifying, redistributing, or repurposing SATURN.
+2. Modifying, redistributing, or repurposing the data accompanying SATURN.
+3. Using SATURN with data extracted from the ORIGINAL SOFTWARE.
+4. Associating the name of the ORIGINAL SOFTWARE with SATURN.  
+   **Example:** Including the name of the ORIGINAL SOFTWARE in the title or description of a gameplay video of SATURN.
+5. Using the name "SATURN" for commercial purposes.  
+   **Example:** Using the name "SATURN" to advertise the sale of peripheral devices ("controllers").
+6. Operating SATURN unattended and/or for profit, in a public area—such as a game center, arcade or convention—as to not risk passers-by mistaking it for the ORIGINAL SOFTWARE.

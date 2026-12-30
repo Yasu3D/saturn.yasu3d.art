@@ -2,7 +2,7 @@
 > [!NOTE]
 > This page explains the file structure for music and chart files, and how they're read by SATURN.
 > If you want to learn more about how to create charts, refer to this page:  
-> <a href="/documentation/saturn-edit/index.html">SATURN EDIT Documentation</a>
+> [SATURN EDIT Documentation](/documentation/saturn-edit/README.md)
 
 ## Entries/Charts
 **Entries** contain metadata (Title, Artist, Notes Designer, etc...), and **Charts** contain Notes and Effects.  
@@ -128,7 +128,7 @@ If the **Song** is a WORLD'S END **Song**, the associated unlockable **Icons** w
 
 > [!NOTE]
 > To learn more about how normal Icons are defined, refer to this page:
-> [Adding Icons](content/icon)
+> [Adding Icons](/documentation/saturn/content/icon.md)
 
 ## Titles
 Every **Entry** in a **Song** with a unique song title automatically defines an unlockable **Title** cosmetic.
@@ -137,7 +137,7 @@ If the **Song** is a WORLD'S END **Song**, the associated unlockable **Titles** 
 
 > [!NOTE]
 > To learn more about how normal Titles are defined, refer to this page:
-> [Adding Icons](content/title)
+> [Adding Icons](/documentation/saturn/content/title.md)
 
 ## Location
 ```file

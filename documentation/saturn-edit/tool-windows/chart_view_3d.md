@@ -2,12 +2,12 @@
 The Chart View (3D) Tool Window is a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) editor that allows you to select, edit and insert all kinds of chart objects.  
 It offers a game-accurate Chart preview, and its layout is reminiscent of the 3D Viewport in Blender.
 
-<img src="media/chart_view_3d.png" alt="The header of the Chart View (3D) Tool Window.">
+<img src="/documentation/saturn-edit/media/chart_view_3d.png" alt="The header of the Chart View (3D) Tool Window.">
 
 ## Header Region
 The header region lists available operations and customization options. 
 
-<img src="media/chart_view_3d_header.png" alt="The header of the Chart View (3D) Tool Window.">
+<img src="/documentation/saturn-edit/media/chart_view_3d_header.png" alt="The header of the Chart View (3D) Tool Window.">
 
 #### Mode
 The mode selector allows you to switch the editor mode.  
@@ -44,7 +44,7 @@ Changes the speed at which Notes, Events, and Bookmarks approach the judgement l
 Changes the brightness of the background.
 
 ## Toolbar
-<img src="media/chart_view_3d_toolbar.png" alt="The toolbar of the Chart View (3D) Tool Window.">
+<img src="/documentation/saturn-edit/media/chart_view_3d_toolbar.png" alt="The toolbar of the Chart View (3D) Tool Window.">
 
 #### Edit Type
 Changes all selected objects to the currently specified Note Type and Bonus Type. 
@@ -64,7 +64,7 @@ Adds a Note with the currently specified Types, Position and Size to the Chart a
 ## Viewport
 The viewport displays a simulation of the Chart, including a basic game UI.
 
-<img src="media/chart_view_3d_viewport.png" alt="The viewport of the Chart View (3D) Tool Window.">
+<img src="/documentation/saturn-edit/media/chart_view_3d_viewport.png" alt="The viewport of the Chart View (3D) Tool Window.">
 
 #### Difficulty
 Displays the difficulty of the Chart, as it would be displayed in-game.

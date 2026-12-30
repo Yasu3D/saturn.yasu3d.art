@@ -21,4 +21,4 @@ SATURN EDIT currently does not have built-in hitsounds. You must source hitsound
 To pick a file for a specific hitsound, press <img src="media/pickfile.png" width="20">. Your selection is automatically loaded into the editor and saved in your config file. There is no need to restart the editor for changes to take effect.
 
 ## Chart Audio
-See [Chart Setup](setup/chart.md)
+See [Chart Setup](/documentation/saturn-edit/setup/chart.md)

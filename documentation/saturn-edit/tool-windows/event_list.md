@@ -1,11 +1,11 @@
 # Event List
-The Event List Tool Window lets you create and edit Global Events in a list view, as an alternative to editing them in the [3D Chart View](tool-windows/chart_view_3d.md).
+The Event List Tool Window lets you create and edit Global Events in a list view, as an alternative to editing them in the [3D Chart View](/documentation/saturn-edit/tool-windows/chart_view_3d.md).
 
 > [!TIP]
 > Global Events only include Tempo Change Events, Metre Change Events, and Tutorial Marker Events.  
-> If you want to edit Layer Events in a list view, you can do so in the [Layer List](tool-windows/layer_list.md).
+> If you want to edit Layer Events in a list view, you can do so in the [Layer List](/documentation/saturn-edit/tool-windows/layer_list.md).
 
-<img src="media/event_list.png">
+<img src="/documentation/saturn-edit/media/event_list.png">
 
 ## Events
 

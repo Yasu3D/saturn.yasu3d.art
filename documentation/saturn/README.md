@@ -1,15 +1,8 @@
 # Introduction
 SATURN is a circular touch slider rhythm game with a big colorful ring. You can view and play user-made charts, and customize your profile with user-made cosmetics.
 
-# Download
-### Windows
-<button type="submit" onclick="window.location.href='https://github.com/Yasu3D/SaturnEdit/releases/latest/download/SaturnEdit-Windows-x64.zip'">Download</button> <span style="color: #959595; font-size: 0.85em;">https://github.com/Yasu3D/SATURN-releases/releases/latest/download/SATURN-Windows-x64.zip</span>
-
-### Linux
-<button type="submit" onclick="window.location.href='https://github.com/Yasu3D/SaturnEdit/releases/latest/download/SaturnEdit-Linux-x64.zip'">Download</button> <span style="color: #959595; font-size: 0.85em;">https://github.com/Yasu3D/SATURN-releases/releases/latest/download/SATURN-Linux-x64.zip</span>
-
 # Setup
-1. Download the latest version of SATURN for your operating system from the links listed above.
+1. Download the latest version of SATURN for your operating system from the [downloads page](/documentation/saturn/download.md).
 2. Extract the downloaded ZIP file to an appropriate location for games.
 3. Run `SATURN.exe`.
 4. Agree to the Terms of Use.
@@ -20,10 +13,9 @@ SATURN is a circular touch slider rhythm game with a big colorful ring. You can 
 
 > [!TIP]
 > To add content, refer to this page:  
-> <a href="/documentation/saturn/index.html#/content/">Adding Content</a>.
+> [Adding Content](/documentation/saturn/content/adding_content.md)
 
 # Recommended System Requirements
-
 ### @1080p60hz
 - Operating System: Windows 11, Windows 10 21H1 or newer, Linux
 - CPU: **Intel Core i5-6500** equivalent or better.

@@ -6,7 +6,7 @@ For custom Input/Output solutions and arcade-style controllers, SATURN uses a lo
 
 > [!NOTE]
 > If you are a developer and wish to connect your custom Input/Output solution to SATURN, refer to this page:  
-> <a href="https://github.com/Yasu3D/SaturnData/tree/master/SaturnData/IO">IO Server/Client implementation in SATURN DATA</a>
+> [IO Server/Client implementation in SATURN DATA](https://github.com/Yasu3D/SaturnData/tree/master/SaturnData/IO)
 
 ## Console
 SATURN offers three controller input methods: Mouse, Touch, and External.  
@@ -54,3 +54,7 @@ For arcade style controllers, the console, panel and reader LEDs will light up.
 
 ## Reader (External only)
 If your Input/Output solution has an IC card reader, it can notify SATURN when a read occurs. This allows you to log into profiles with an IC card.
+
+## Debug
+- Press <kbd>F1</kbd> to toggle the LED Preview ON/OFF.
+- Press <kbd>F2</kbd> to toggle the FPS Counter ON/OFF.

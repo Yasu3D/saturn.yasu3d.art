@@ -22,7 +22,7 @@ Press <img src="media/search.png" width="20"> or <kbd>Ctrl</kbd>-<kbd>F</kbd> to
 Press <img src="media/volume.png" width="20"> to open a volume mixer to adjust your volume and select hitsounds.
 
 > [!TIP]
-> For more information, refer to this page: [Audio Setup](setup/audio.md).
+> For more information, refer to this page: [Audio Setup](/documentation/saturn-edit/setup/audio.md).
 
 ### Settings
 Press <img src="media/settings.png" width="20"> or <kbd>Ctrl</kbd>-<kbd>Alt</kbd>-<kbd>S</kbd> to open the settings window.
@@ -37,15 +37,15 @@ Press <img src="media/redo.png" width="20"> or <kbd>Ctrl</kbd>-<kbd>Y</kbd> to r
 The Note Palette lets you change the Type of the Cursor Note.
 
 > [!TIP]
-> If you wish to change the Type of *existing* Notes, use the [Inspector](tool-windows/inspector.md) Tool Window 
-> or the dedicated button found in the [Chart View (3D)](tool-windows/chart_view_3d.md#edit-type) Tool Window instead. 
+> If you wish to change the Type of *existing* Notes, use the [Inspector](/documentation/saturn-edit/tool-windows/inspector.md) Tool Window 
+> or the dedicated button found in the [Chart View (3D)](/documentation/saturn-edit/tool-windows/chart_view_3d.md#edit-type) Tool Window instead. 
 
-<img src="media/chart_editor_note_palette.png">
+<img src="/documentation/saturn-edit/media/chart_editor_note_palette.png">
 
 ## Playback Controls
 The playback controls let you navigate in time and configure playback.
 
-<img src="media/chart_editor_playback.png">
+<img src="/documentation/saturn-edit/media/chart_editor_playback.png">
 
 ### Play/Pause
 Plays or Pauses playback.
@@ -67,7 +67,7 @@ Enables a metronome that plays a user-defined sound every beat.
 
 > [!IMPORTANT]
 > If you do not have a metronome sound effect selected, no sounds will play even with the metronome enabled.  
-> Please refer to this page to learn how to set up editor audio: [Audio Setup](setup/audio.md)
+> Please refer to this page to learn how to set up editor audio: [Audio Setup](/documentation/saturn-edit/setup/audio.md)
 
 ### Playback Settings
 Adjust settings specifically related to playback.
@@ -101,4 +101,4 @@ When an audio file is loaded, a coarse waveform will appear to help navigate a s
 The Dock Area lets you create a custom layout for the chart editor that suits your needs. Your layout is saved between sessions, and can also be saved to an external file to share with others.
 
 > [!TIP]
-> If you want to learn more about individual Tool Windows, you can start with [Chart View (3D)](tool-windows/chart_view_3d.md) and explore the other pages in the Tool Windows category.
+> If you want to learn more about individual Tool Windows, you can start with [Chart View (3D)](/documentation/saturn-edit/tool-windows/chart_view_3d.md) and explore the other pages in the Tool Windows category.

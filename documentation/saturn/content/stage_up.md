@@ -12,7 +12,7 @@ Every **Stage-Up Stage** can define up to four unlockable **Emblem** cosmetics t
 
 > [!NOTE]
 > To learn more about how normal Emblems are defined, refer to this page:  
-> [Adding Emblems](content/emblem)
+> [Adding Emblems](/documentation/saturn/content/emblem.md)
 
 ## Location
 ```file

@@ -4,7 +4,7 @@ The majority of LED animations/effects are hard-coded. However, a few of them ar
 > [!NOTE]
 > Custom LED animations for the 'See You' screen can also be added to Navigators.
 > For more information where to define those, refer to this page:  
-> [Adding Navigators](content/navigator)
+> [Adding Navigators](/documentation/saturn/content/navigator.md)
 
 ## Format
 ### File
@@ -18,10 +18,10 @@ Individual frames are separated by a 1px tall stripe of clear pixels `rgba(0, 0,
 ### Frame
 A frame maps to the ring like this:
 
-<img src="/documentation/saturn/media/leds_horizontal.png" alt="horizontal led mapping" width="512">
-<img src="/documentation/saturn/media/leds_horizontal_texture.png" alt="horizontal led mapping texture" width="512" style="image-rendering: pixelated">
-<img src="/documentation/saturn/media/leds_vertical.png" alt="horizontal led mapping" width="512">
-<img src="/documentation/saturn/media/leds_vertical_texture.png" alt="horizontal led mapping texture" width="512" style="image-rendering: pixelated">
+<img src="/documentation/saturn/_media/leds_horizontal.png" alt="horizontal led mapping" width="512">
+<img src="/documentation/saturn/_media/leds_horizontal_texture.png" alt="horizontal led mapping texture" width="512" style="image-rendering: pixelated">
+<img src="/documentation/saturn/_media/leds_vertical.png" alt="horizontal led mapping" width="512">
+<img src="/documentation/saturn/_media/leds_vertical_texture.png" alt="horizontal led mapping texture" width="512" style="image-rendering: pixelated">
 
 ## Location
 ```file

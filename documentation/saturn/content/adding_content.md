@@ -1,7 +1,7 @@
 > [!NOTE]
 > This section explains the file structure for content files, and how they're read by SATURN.
 > If you want to learn more about how to *create* content, refer to this page:  
-> <a href="/documentation/saturn-edit/index.html">SATURN EDIT Documentation</a>
+> [SATURN EDIT Documentation](/documentation/saturn-edit/README.md)
 
 > [!NOTE]
 > For more information about how to add any type of content, refer to the content-specific pages.
