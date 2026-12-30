@@ -3,6 +3,8 @@
     --color-bg                 : #222;
     --code-bg                  : var(--color-mono-2);
     --link-underline-thickness : 1px;
+    --content-margin-inline: 70px;
+    --content-max-width    : 100%;
 }
 
 .cover {
