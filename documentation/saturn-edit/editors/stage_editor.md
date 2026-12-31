@@ -22,7 +22,7 @@ Press <img src="media/search.png" width="20"> or <kbd>Ctrl</kbd>-<kbd>F</kbd> to
 Press <img src="media/volume.png" width="20"> to open a volume mixer to adjust your volume and select hitsounds.
 
 > [!TIP]
-> For more information, refer to this page: [Audio Setup](setup/audio.md).
+> For more information, refer to this page: [Audio Setup](/documentation/saturn-edit/setup/audio.md).
 
 ### Settings
 Press <img src="media/settings.png" width="20"> or <kbd>Ctrl</kbd>-<kbd>Alt</kbd>-<kbd>S</kbd> to open the settings window.

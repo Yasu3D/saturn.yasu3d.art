@@ -1,46 +1,44 @@
 <!-- docs/_sidebar.md -->
 
-- [Introduction]()
-- [Changelog](changelog.md)
+- [Introduction](/documentation/saturn-edit/README.md)
 
----
-
-- [Shortcut Notation Conventions](shortcut_notation_conventions.md)
-- [Glossary](glossary.md)
-- [FAQ](faq.md)
-
----
+- [Shortcut Notation Conventions](/documentation/saturn-edit/shortcut_notation_conventions.md)
+- [Glossary](/documentation/saturn-edit/glossary.md)
+- [FAQ](/documentation/saturn-edit/faq.md)
 
 - Setup
-  - [Editor Setup](setup/editor.md)
-  - [Audio Setup](setup/audio.md)
-  - [Chart Setup](setup/chart.md)
+
+  - [Editor Setup](/documentation/saturn-edit/setup/editor.md)
+  - [Audio Setup](/documentation/saturn-edit/setup/audio.md)
+  - [Chart Setup](/documentation/saturn-edit/setup/chart.md)
 
 - Guides
-  - [Transition Guide](guides/transition_guide.md)
-  - [Working with Filepaths in SATURN EDIT](guides/working_with_filepaths.md)
-  - [Selection Priority in SATURN EDIT](guides/selection_priority.md)
+
+  - [Transition Guide](/documentation/saturn-edit/guides/transition_guide.md)
+  - [Working with Filepaths in SATURN EDIT](/documentation/saturn-edit/guides/working_with_filepaths.md)
+  - [Selection Priority in SATURN EDIT](/documentation/saturn-edit/guides/selection_priority.md)
 
 - Editors
-  - [Chart Editor](editors/chart_editor.md)
-  - [Stage Editor](editors/stage_editor.md)
-  - [Cosmetic Editor](editors/cosmetic_editor.md)
+
+  - [Chart Editor](/documentation/saturn-edit/editors/chart_editor.md)
+  - [Stage Editor](/documentation/saturn-edit/editors/stage_editor.md)
+  - [Cosmetic Editor](/documentation/saturn-edit/editors/cosmetic_editor.md)
 
 - Tool Windows
-  - [Chart View (3D)](tool-windows/chart_view_3d.md)
-  - [Chart View (Text)](tool-windows/chart_view_text.md)
-  - [Chart Properties](tool-windows/chart_properties.md)
-  - [Chart Statistics](tool-windows/chart_statistics.md)
-  - [Proofreader](tool-windows/proofreader.md)
-  - [Event List](tool-windows/event_list.md)
-  - [Layer List](tool-windows/layer_list.md)
-  - [Inspector](tool-windows/inspector.md)
-  - [Cursor](tool-windows/cursor.md)
-  - [Waveform](tool-windows/waveform.md)
 
----
+  - [Chart View (3D)](/documentation/saturn-edit/tool-windows/chart_view_3d.md)
+  - [Chart View (Text)](/documentation/saturn-edit/tool-windows/chart_view_text.md)
+  - [Chart Properties](/documentation/saturn-edit/tool-windows/chart_properties.md)
+  - [Chart Statistics](/documentation/saturn-edit/tool-windows/chart_statistics.md)
+  - [Proofreader](/documentation/saturn-edit/tool-windows/proofreader.md)
+  - [Event List](/documentation/saturn-edit/tool-windows/event_list.md)
+  - [Layer List](/documentation/saturn-edit/tool-windows/layer_list.md)
+  - [Inspector](/documentation/saturn-edit/tool-windows/inspector.md)
+  - [Cursor](/documentation/saturn-edit/tool-windows/cursor.md)
+  - [Waveform](/documentation/saturn-edit/tool-windows/waveform.md)
 
 - See Also
-  - <a href="/documentation/saturn/index.html">SATURN Documentation</a>
-  - <a href="/documentation/saturn-data/index.html">SATURN DATA Documentation</a>
-  - <a href="/documentation/saturn-view/index.html">SATURN VIEW Documentation</a>
+
+  - [SATURN Documentation](/documentation/saturn/README.md)
+  - [SATURN DATA Documentation](/documentation/saturn-data/README.md)
+  - [SATURN VIEW Documentation](/documentation/saturn-view/README.md)

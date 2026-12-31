@@ -2,11 +2,11 @@
 The Chart View (Text) Tool Window is a text editor that lets you directly edit Charts in the SAT format.
 The Chart text data is automatically updated every time a change is made.
 
-<img src="media/chart_view_txt.png">
+<img src="/documentation/saturn-edit/media/chart_view_txt.png" alt="Text Chart View">
 
 > [!TIP]
 > If you'd like to learn more about the SAT format, refer to this page:
-> <a href="/documentation/saturn-data/index.html#/notation/format-specifications/sat_latest">SAT Format Specification</a>
+> [SAT Format Specification](/documentation/saturn-data/notation/format-specifications/sat_latest.md)
 
 ## Options
 A list of options in the top right corner for how the Chart data should be displayed.
@@ -24,7 +24,9 @@ Attempts to apply changes made to the Chart data.
 > When changes are applied your operation history is reset. You will not be able to undo previously applied operations.
 
 ## Errors
-<img src="media/chart_view_txt_error.png">
+<img src="/documentation/saturn-edit/media/chart_view_txt_error.png" alt="Errors">
 
-If mistakes in the data are found, changes won't be applied and a list of error messages will appear.  
-Error messages are explained in detail on this page: <a href="/documentation/saturn-data/index.html#/notation/format_errors">Format Errors</a>.
+> [!IMPORTANT]
+> If mistakes in the data are found, changes won't be applied and a list of error messages will appear.  
+Error messages are explained in detail on this page:  
+> [Format Errors](/documentation/saturn-data/notation/format_errors.md).

@@ -3,8 +3,175 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="593664f8-6730-439f-9100-280782d80830" name="Changes" comment="" />
+    <list default="true" id="593664f8-6730-439f-9100-280782d80830" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/_media/wordmark_mono.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/saturn/.nojekyll" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/saturn/download.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.nojekyll" beforeDir="false" afterPath="$PROJECT_DIR$/_coverpage.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/prism-sat.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/prism-sat.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/_sidebar.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/console_color.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/emblem.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/icon.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/navigator.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/note_sound.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/plate.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/system_music.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/system_sound.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/cosmetics/title.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/faq.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/getting_started.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/reading_charts.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/reading_other_content.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/writing_charts.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/guides/writing_other_content.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/items/content_item.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/items/cosmetic_item.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_position_0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_position_20.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_position_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_size_10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_size_15.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/media/example_size_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/music/folder.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/music/song.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/chart.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/entry.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/format-specifications/mer.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/format-specifications/sat_latest.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/format-specifications/sat_v1.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/format-specifications/sat_v2.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/notation/format_errors.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/stage-up/stage_up_song.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-data/stage-up/stage_up_stage.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/_sidebar.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/changelog.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/editors/chart_editor.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/editors/cosmetic_editor.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/editors/stage_editor.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/faq.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/glossary.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/guides/selection_priority.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/guides/transition_guide.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/guides/working_with_filepaths.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/automate.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_editor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_editor_header.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_editor_note_palette.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_editor_playback.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_properties.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_statistics.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_3d.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_3d_header.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_3d_toolbar.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_3d_viewport.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_txt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/chart_view_txt_error.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/cosmetic_editor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/cosmetic_editor_header.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/cursor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/event_list.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/inspector.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/inspector_empty.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/interface_blank.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/layer_list.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/offset.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/pickfile.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/proofreader.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/proofreader_criteria.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/redo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/search.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/seek_slider_waveform.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/settings.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/stage_editor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/stage_editor_header.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/undo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/update.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/volume.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/warning.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/media/waveform.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/setup/audio.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/setup/chart.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/setup/editor.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/shortcut_notation_conventions.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/chart_properties.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/chart_statistics.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/chart_view_3d.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/chart_view_text.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/cursor.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/event_list.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/inspector.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/layer_list.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/proofreader.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-edit/tool-windows/waveform.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/_sidebar.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/adding_content.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/cosmetics.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/led.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/locales.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/music.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/custom-content/stage_up.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/operation-info/error_messages.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/operation-info/system_test_menu.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-old/operation-info/usb_data_import.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-view/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-view/_sidebar.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn-view/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/_sidebar.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/adding_content.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/console_color.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/emblem.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/file_formats.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/icon.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/judgement_line_color.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/led.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/localization.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/music.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/navigator.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/note_sound.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/plate.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/stage_up.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/system_music.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/system_sound.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/content/title.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/faq.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_horizontal.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_horizontal_texture.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_vertical.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/media/leds_vertical_texture.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/error_messages.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/save_data.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/test_menu/hardware_config.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/test_menu/import_data.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/test_menu/manage_data.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/operator/test_menu/software_config.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/player/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/documentation/_README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/player/auto_play.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/player/card_support.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/player/controls_leds.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/terms_of_use.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/saturn/version_history.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/documentation/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -32,6 +199,9 @@
   &quot;associatedIndex&quot;: 2
 }</component>
   <component name="ProjectId" id="2xyREEur4UiMxmJh4FK127OjQ43" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -40,8 +210,13 @@
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;saturn-release-docs&quot;,
     &quot;last_opened_file_path&quot;: &quot;X:/_Software Development/saturn.yasu3d.art&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,

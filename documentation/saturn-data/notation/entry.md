@@ -1,7 +1,7 @@
 # Entry
-Holds all metadata for a [Chart](/notation/chart.md).
+Holds all metadata for a [Chart](/documentation/saturn-data/notation/chart.md).
 
-Entries represent a [Song's](/music/song.md) "difficulty" in SATURN, and get sorted into [Folders](/music/folder.md) accordingly.
+Entries represent a Song's "difficulty" in SATURN, and get sorted into Folders accordingly.
 
 ## Properties
 
