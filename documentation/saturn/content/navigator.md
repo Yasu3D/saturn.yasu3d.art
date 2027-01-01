@@ -214,7 +214,8 @@ Navigators use the following Dialogue Ids:
 | `song_select_finalcheck_timeup`             | Timer runs out in 'Final Check' menu.                                                                      |              |
 | `song_select_finalcheck_start`              | Player starts the Song.                                                                                    |              |
 | `song_select_timeup_empty_folder`           | Timer runs out in 'Folder Select' menu, while an empty Folder is selected.                                 |              |
-| `song_select_timeup_no_chart`               | Timer runs out in 'Song Select' or 'Final Check' menu, while an Entry with no Chart is selected.           |              |
+| `song_select_timeup_no_chart`               | Timer runs out in 'Song Select' menu, while a Song with no valid Charts is selected.                       |              |
+| `song_select_finalcheck_timeup_no_chart`    | Timer runs out in 'Final Check' menu, while an Entry with no valid Chart is selected.                      |              |
 | `stageup_select_explanation`                | 1/2 Enter 'Stage-Up' menu.                                                                                 |              |
 | `stageup_select_greet`                      | 2/2 Enter 'Stage-Up' menu.                                                                                 |              |
 | `stageup_song_1`                            | 'Final Check' menu for first song in Stage-Up mode.                                                        |              |
