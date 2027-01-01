@@ -167,7 +167,7 @@ Navigators use the following Dialogue Ids:
 | `song_select_folder_version_2`              | Select Folder with Version '2'.                                                                            |              |
 | `song_select_folder_version_2_5`            | Select Folder with Version '2.5'.                                                                          |              |
 | `song_select_folder_version_3`              | Select Folder with Version '3'.                                                                            |              |
-| `song_select_folder_version_SATURN`         | Select Folder with Version 'SATURN'.                                                                       |              |
+| `song_select_folder_version_saturn`         | Select Folder with Version 'SATURN'.                                                                       |              |
 | `song_select_folder_alphabet_blank`         | Select Folder with blank text.                                                                             |              |
 | `song_select_folder_alphabet_row_a`         | Select Folder with kana row 'A'                                                                            |              |
 | `song_select_folder_alphabet_row_ka`        | Select Folder with kana row 'Ka'                                                                           |              |
