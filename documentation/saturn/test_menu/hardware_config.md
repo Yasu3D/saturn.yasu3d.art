@@ -12,7 +12,8 @@ Scales the viewport larger/smaller to align it with a custom controller.
 > To match the viewport of the original software, choose the following values:  
 > **VIEWPORT OFFSET X** to `0`  
 > **VIEWPORT OFFSET Y** to `-12`  
-> **VIEWPORT SCALE** to `98`
+> **VIEWPORT SCALE** to `98`  
+> **FULLSCREEN** to `FULLSCREEN`
 
 ## Display Settings
 ### Resolution

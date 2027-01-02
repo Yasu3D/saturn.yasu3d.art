@@ -13,6 +13,10 @@ Every `.sat` file defines one **Entry** and one **Chart**.
 Any directory containing one or more **Entries** will be recognized as a **Song**.
 Songs can be of two different types, depending on the defined Entries.
 
+> [!NOTE]
+> In the 'Song Select' menu, SATURN displays the metadata of the currently selected **Entry**, not the **Song** as a whole.
+> This allows each **Entry** of a **Song** to have unique metadata.
+
 ### Standard Song
 A standard **Song** has four 'slots' for **Entries**, one of each **Difficulty** (Normal, Hard, Expert, Inferno).  
 This means a standard **Song** can hold at most four **Entries**.
@@ -29,10 +33,6 @@ A WORLD'S END **Song** can hold any number of **Entries**, as long as their Diff
 > Standard and WORLD'S END **Songs** can share the same directory, but in SATURN they will still be counted as separate **Songs**.
 >
 > Doing this is recommended, as it avoids duplicating audio, image, and video files.
-
-> [!NOTE]
-> In the 'Song Select' menu, SATURN displays the metadata of the currently selected **Entry**, not the **Song** as a whole.
-> This allows each **Entry** of a **Song** to have unique metadata.
 
 ## Folders
 > [!NOTE]
