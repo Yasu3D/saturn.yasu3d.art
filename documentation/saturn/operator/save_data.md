@@ -11,3 +11,15 @@ The guest profile is saved to `/SATURN/Guest/profile.sct` and can be modified to
 
 ## Config
 The Test Menu hardware and software configuration is saved to `/SATURN/machine_settings.sct`.
+
+## ID Conflicts
+If SATURN detects conflicting content IDs, a list of them will be saved to `/SATURN/id_conflicts.txt`.  
+
+> [!NOTE]
+> To avoid confusion, the file is deleted when no conflicts are found. 
+
+## Player Log
+Unity writes a log every time you play SATURN, and saves it to `/SATURN/Player.log`, and backs up the previous log to `/SATURN/Player-prev.log`.  
+
+> [!IMPORTANT]
+> When reporting an issue, you should include this log file to help with debugging.
