@@ -12,6 +12,15 @@ Please restart the game, and see if doing the same thing you did prior to the er
 > If it happens repeatedly after a certain action is performed, there is likely an error in the game.  
 > [Please report this issue here, with steps to reproduce the error.](https://github.com/Yasu3D/SATURN-releases/issues)
 
+## #1000: Conflicting Content IDs were found.
+Appears if any content item shares an ID with another content item of the same type.
+
+#### Solution:
+1. Go to the [Save Data Location](/documentation/saturn/operator/save_data).
+2. Open `id_conflicts.txt`
+3. Edit the IDs of the content items at the listed file paths, until they are all different from each other.
+4. Restart the game.
+
 ## #1001: No Music Data was found.
 Appears if there is no valid Music in `./Data/Music/`.  
 Please add at least one Song and restart the game.
