@@ -15,3 +15,4 @@ These Terms of Use are subject to change without prior notice. Any changes will 
 5. Using the name "SATURN" for commercial purposes.  
    **Example:** Using the name "SATURN" to advertise the sale of peripheral devices ("controllers").
 6. Operating SATURN unattended and/or for profit, in a public area—such as a game center, arcade or convention—as to not risk passers-by mistaking it for the ORIGINAL SOFTWARE.
+7. Developing tools and external software for SATURN with the help of Large Language Models.
